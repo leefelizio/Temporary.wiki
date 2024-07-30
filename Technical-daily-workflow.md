@@ -150,3 +150,5 @@ If you feel that your code is ready to be deployed to production, move to the ne
 2. Press the green button that has the option `Squash and merge` selected to deploy your code to production.
 
 3. Review your changes on production. If needed to do any further adjusments, create a new ticket on ClickUp and repeat the process that is detailed on this page.
+
+4. Once you confirm that your new code is working well on production, go to ClickUp and close your task.
