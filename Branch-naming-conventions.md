@@ -1,4 +1,4 @@
-
+Branch naming conventions are useful to keep consistency between developers, to be able to search for past commits easily, to be able to understand in a glance what that branch is designated to, to facilitate working together and to maintain a project.
 
 # Structure
 
@@ -19,8 +19,8 @@
 1. Add
 2. Update
 3. Remove
-4. Review - when you are appliying a design or code review
-5. Polish - when you are refactoring and/or optimising a code / feature
+4. Review - when you are applying a design, peer or code review
+5. Polish - when you are refactoring, polishing and/or optimising a code and/or feature
 6. Test
 
 
@@ -39,6 +39,7 @@ header/update/button
 header/remove/button
 header/review/button
 header/polish/button
+footer/test/conditional-announcement-bar
 ```
 
 ```
@@ -47,6 +48,7 @@ footer/update/button
 footer/remove/button
 footer/review/button
 footer/polish/button
+footer/test/conditional-copyright-text
 ```
 
 ```
