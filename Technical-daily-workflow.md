@@ -8,7 +8,6 @@ _The instructions below assume that you already cloned the repository `shopify-t
 
 
 # Setup your local environment 
-Using the terminal is a good practice and gives full control to the developer in how to config environments and tasks management on the development phase without mentioning that it is the best way to deal with issues.
 
 Using the terminal:
 
