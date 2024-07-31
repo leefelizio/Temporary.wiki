@@ -27,7 +27,7 @@ git status
 git checkout main
 ```
 
-4. Pull remote changes with the command below. Normally they don't appear correctly when you simply do a `git status` that is more accurate for local changes.
+4. Pull remote changes with the command below.
 ```
 git pull
 ```
