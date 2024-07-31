@@ -54,7 +54,7 @@ git checkout -b feature/add/product-tabs-of-meta-objects
 
 5. Perform a local QA from a small screen until a large desktop screen. Recommended to check from `340px` passing by the breakpoints `750px` and `990px` until at least `2400px`. 
 
-> Recommended to use the option "Responsive" available on the Chrome Developer inspector tools. The shortcut to open the Chrome Developer tools in Mac is `option` + `command` + `i`. Once it is opened, you can use the keyboard shortcut `shift` + `command` + `M` to toggle the responsive view. When you are there, it is recommended to set the parameter `Dimensions` as `Responsive` so you have full control and can go trhough all the breakpoints to test responsiveness.
+> Recommended to use the option "Responsive" available on the Chrome Developer inspector tools. It is recommended to set the parameter `Dimensions` as `Responsive` so you have full control and can go through all the breakpoints to test responsiveness.
 
 6. Make the necessary adjustments on the code
 
