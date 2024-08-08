@@ -1,5 +1,7 @@
 _The instructions below assume that you already cloned the repository `shopify-theme-yes` into your local machine._
 
+# How to start cooking your daily meal? 
+
 # Choose your task
 
 1. Go to ClickUp and pick the task that you're going to work on or create a task that specifies the work that needs to be done
@@ -31,22 +33,21 @@ git checkout main
 git pull
 ```
 
-5. Create the branch that you're going to be working on using the Branch naming conventions document as a guide `ADD LINK HERE #######`
+5. Create the branch that you're going to be working on using the Branch naming conventions document as a guide. [Open naming conventions](https://github.com/ecom-ndk-group-org/shopify-theme-yes/wiki/Branch-naming-conventions)
 ```
 git checkout -b feature/add/product-tabs-of-meta-objects
 ```
 
 # Work in the task locally
 
-1. Code using the Developer Toolkit. [Open it](https://github.com/ecom-ndk-group-org/shopify-theme-yes/wiki)
+1. Code using the Wiki pages, one by one. [Open it](https://github.com/ecom-ndk-group-org/shopify-theme-yes/wiki)
 
 
 # Review locally your task
 
-
 1. Check that implemented solution corresponds to all the task needs
 
-2. Check that your code is using all the Shopify standards to work in a section in case you are working in a section. [Check it](https://github.com/ecom-ndk-group-org/shopify-theme-yes/wiki/Standards-to-create-a-Shopify-section)
+2. Check that your code is using the Shopify recommendations to work in a section in case you are working in a section. [Check it](https://github.com/ecom-ndk-group-org/shopify-theme-yes/wiki/How-to-create-a-Shopify-section)
 
 3. Check that you are using the available CSS variables. [Check it](https://github.com/ecom-ndk-group-org/shopify-theme-yes/blob/main/assets/variables.css)
 
@@ -54,9 +55,30 @@ git checkout -b feature/add/product-tabs-of-meta-objects
 
 5. Perform a local QA from a small screen until a large desktop screen. Recommended to check from `340px` passing by the breakpoints `750px` and `990px` until at least `2400px`. 
 
-> Recommended to use the option "Responsive" available on the Chrome Developer inspector tools. It is recommended to set the parameter `Dimensions` as `Responsive` so you have full control and can go through all the breakpoints to test responsiveness.
+> _Responsive recommendations_
+> * _Recommended to use the option "Responsive" available on the Chrome Developer inspector tools._ 
+> * _It is recommended to set the parameter `Dimensions` as `Responsive` so you have full control and can go through all the breakpoints to test responsiveness._
 
-6. Make the necessary adjustments on the code
+6. Make sure that your code is compliant with the SEO HTML markup semantics. [Check a SEO Markup overview](https://www.semrush.com/blog/html-tags-for-seo/?kw=&cmp=FR_SRCH_DSA_Blog_EN&label=dsa_pagefeed&Network=g&Device=c&utm_content=676606895273&kwid=dsa-2185834088336&cmpid=18361911540&agpid=158109740127&BU=Core&extid=139075478196&adpos=&gad_source=1&gclid=EAIaIQobChMIqZb-38HihwMV1JmDBx2TvjmNEAAYASAAEgK4hfD_BwE)
+
+
+7. Check that your code is compliant with the accessibility WCAG 2.0 guidelines. [Check basics](https://medium.com/@zmactavish/15-html-tags-for-accessibility-2738183cbc3). 
+ 
+7.1. Review `aria-label` attribute properties to provide an accessible name for elements where the name is not clear to check if you need it in the context of your code. [Check it](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-label)
+
+7.2. Review `aria-expanded` for when an object visibility is toggled through an interactive control in case you have this context. Example: accordion, tabs, display/hide content through a button, etc. [Check it](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-expanded)
+
+7.3. Check that if your code has any `<img>` that an `alt` is provided.
+
+> _About Accesibility WCAG 2.0 Guidelines_
+> * _What are the Accessibility WCAG 2.0 guidelines?_ 
+> * _Check it out the [official W3 website](https://www.w3.org/TR/WCAG20/)_
+
+8. Make the necessary adjustments on the code
+
+> _About code reviews_
+> * _Not sure about the importance of code reviews? Recommended [article](https://github.com/resources/articles/software-development/how-to-improve-code-with-code-reviews) published by GitHub_
+> * _Need some structure for your code reviews? Here there is a great [article](https://medium.com/@sureshbabug/pull-requests-management-guidelines-323780d2e4e8) about it_
 
 
 # Commit your changes
@@ -103,7 +125,7 @@ git commit -m "Cleaning unused code"
 another examples:
 
 ```
-git commit -m "Using CSS variables"
+git commit -m "Assigning CSS variables"
 ```
 ```
 git commit -m "Polishing spacing on responsive"
@@ -150,4 +172,16 @@ If you feel that your code is ready to be deployed to production, move to the ne
 
 3. Review your changes on production. If needed to do any further adjusments, create a new ticket on ClickUp and repeat the process that is detailed on this page.
 
-4. Once you confirm that your new code is working well on production, go to ClickUp and close your task.
+4. Once you confirm that your new code is working well on production: 
+
+4.1. Delete the branch that you worked on locally. Replace the name of the branch below by the name of your actual branch
+```
+git checkout main
+```
+
+```
+git branch -d feature/add/product-tabs-of-meta-objects
+```
+4.2. Delete the branch that you worked on on remote. You can do it by terminal or in the GitHub web. By the web, simply go to this repo (repository) in GitHub > Branches and delete the branch that you used.
+
+4.3. Go to ClickUp and close your task.
