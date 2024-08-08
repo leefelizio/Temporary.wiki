@@ -7,21 +7,21 @@ Branch naming conventions are useful to keep consistency between developers, to 
 
 # Kind of task
 
-1. Feature
-2. Header
-3. Footer
-4. Global
-5. Bugfix
+1. `feature`
+2. `header`
+3. `footer`
+4. `global`
+5. `bugfix`
 
 
 # Action
 
-1. Add
-2. Update
-3. Remove
-4. Review - when you are applying a design, peer or code review
-5. Polish - when you are refactoring, polishing and/or optimising a code and/or feature
-6. Test
+1. `add`
+2. `update`
+3. `remove`
+4. `review` - when you are applying a design, peer or code review
+5. `polish` - when you are refactoring, polishing and/or optimising a code and/or feature
+6. `test`
 
 
 # Examples
@@ -63,8 +63,4 @@ global/test/shop-variables
 ```
 bugfix/update/horizontal-scroll-responsive
 ```
-
-
-
-
 
