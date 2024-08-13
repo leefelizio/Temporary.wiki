@@ -76,7 +76,7 @@ git checkout -b feature/add/product-tabs-of-meta-objects
 
 8. If you are adding images or icons in your commit:
 
-8.1. Optimise them by reducing the file size as much as possible without loosing quality. Acceptable value is around ~ 100KB / 200KB for big images. For icons below 50KB. If you don't have any tool to do it, you can use ImageOptim and configure the PNG and JPG enabling lossy minification and setting it to 60%. This config still preserves good quality and reduces significantly the file size. (Install it for mac)[https://imageoptim.com/mac]
+8.1. Optimise them by reducing the file size as much as possible without loosing quality. Acceptable value is around ~ 100KB / 600KB for big images. For icons below 50KB. If you don't have any tool to do it, you can use ImageOptim and configure the PNG and JPG enabling lossy minification and setting it to 60%. This config still preserves good quality and reduces significantly the file size. (Install it for mac)[https://imageoptim.com/mac]
 
 8.2. Rename the image file to a understandable, descriptive, short and readable name. For example, if the image is an icon for the cart, rename it to `icon-cart`. If you have two images for a banner that represents a team section, one for desktop and one for mobile, rename them to `home-team-desktop` and `home-team-mobile`. If you have to change images to a second version, simply go incrementing a number in the end, like - for example -, `home-team-desktop-2` and `home-team-mobile-2`. Use lowercase and separate words with hyphens. 
 
