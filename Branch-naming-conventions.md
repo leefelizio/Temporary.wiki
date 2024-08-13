@@ -11,7 +11,7 @@ Branch naming conventions are useful to keep consistency between developers, to 
 2. `header`
 3. `footer`
 4. `global`
-5. `bugfix`
+5. `hotfix`
 
 
 # Action
@@ -61,6 +61,6 @@ global/test/shop-variables
 ```
 
 ```
-bugfix/update/horizontal-scroll-responsive
+hotfix/remove/horizontal-scroll-responsive
 ```
 
