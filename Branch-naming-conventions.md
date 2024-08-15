@@ -27,13 +27,13 @@ Branch naming conventions are useful to keep consistency between developers, to 
 
 # Examples
 ## `feature` branches
-```
-feature/add/share-button
-feature/update/share-button
-feature/remove/share-button
-feature/review/share-button
-feature/polish/share-button
-```
+
+* `feature/add/share-button`
+* `feature/update/share-button`
+* `feature/remove/share-button`
+* `feature/review/share-button`
+* `feature/polish/share-button`
+
 
 ## `header` branches
 ```
