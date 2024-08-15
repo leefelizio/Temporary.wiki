@@ -36,24 +36,24 @@ Branch naming conventions are useful to keep consistency between developers, to 
 
 
 ## `header` branches
-```
-header/add/button
-header/update/button
-header/remove/button
-header/review/button
-header/polish/button
-footer/test/conditional-announcement-bar
-```
+
+* `header/add/button`
+* `header/update/button`
+* `header/remove/button`
+* `header/review/button`
+* `header/polish/button`
+
 
 ## `footer` branches
-```
-footer/add/button
-footer/update/button
-footer/remove/button
-footer/review/button
-footer/polish/button
-footer/test/conditional-copyright-text
-```
+
+* `footer/add/button`
+* `footer/update/button`
+* `footer/remove/button`
+* `footer/review/button`
+* `footer/polish/button`
+* `footer/test/conditional-copyright-text`
+* `footer/test/conditional-announcement-bar`
+
 
 ## `page` branches
 ```
@@ -66,18 +66,18 @@ page/test/about-us
 ```
 
 ## `global` branches
-```
-global/add/shop-variables
-global/update/shop-variables
-global/remove/shop-variables
-global/review/shop-variables
-global/polish/shop-variables
-global/test/shop-variables
-```
+
+* `global/add/shop-variables`
+* `global/update/shop-variables`
+* `global/remove/shop-variables`
+* `global/review/shop-variables`
+* `global/polish/shop-variables`
+* `global/test/shop-variables`
+
 
 ## `hotfix` branches
-```
-hotfix/remove/horizontal-scroll-responsive
-hotfix/update/script-active-navigation-item
-```
+
+* `hotfix/remove/horizontal-scroll-responsive`
+* `hotfix/update/script-active-navigation-item`
+
 
