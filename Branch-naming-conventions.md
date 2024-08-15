@@ -68,14 +68,13 @@ Branch naming conventions are useful to keep consistency between developers, to 
 
 
 ## `page` branches
-```
-page/add/about-us
-page/update/about-us
-page/remove/about-us
-page/review/about-us
-page/polish/about-us
-page/test/about-us
-```
+
+* `page/add/about-us`
+* `page/update/about-us`
+* `page/remove/about-us`
+* `page/review/about-us`
+* `page/polish/about-us`
+* `page/test/about-us`
 
 ## `global` branches
 
