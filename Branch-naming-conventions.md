@@ -2,27 +2,39 @@ Branch naming conventions are useful to keep consistency between developers, to 
 
 # Structure
 
-`{kind-of-task} / {action} / {specific-task-name}`
+## `kind-of-task/action/specific-task-name`
 
 
 # Kind of task
 
-1. `feature`
-2. `header`
-3. `footer`
-4. `page`
-5. `global`
-6. `hotfix`
+1. ## `feature`
+
+2. ## `header`
+
+3. ##  `footer`
+
+4. ## `page`
+
+5. ## `global`
+
+6. ## `hotfix`
 
 
 # Action
 
-1. `add`
-2. `update`
-3. `remove`
-4. `review` - when you are applying a design, peer or code review
-5. `polish` - when you are refactoring, polishing and/or optimising a code and/or feature
-6. `test`
+1. ## `add`
+
+2. ## `update`
+
+3. ## `remove`
+
+4. ## `review` 
+> _When you are applying a design, peer or code review_
+
+5. ## `polish` 
+> _When you are refactoring, polishing and/or optimising a code and/or feature_
+
+6. ## `test`
 
 
 # Examples
