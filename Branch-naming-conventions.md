@@ -10,8 +10,9 @@ Branch naming conventions are useful to keep consistency between developers, to 
 1. `feature`
 2. `header`
 3. `footer`
-4. `global`
-5. `hotfix`
+4. `page`
+5. `global`
+6. `hotfix`
 
 
 # Action
@@ -25,6 +26,7 @@ Branch naming conventions are useful to keep consistency between developers, to 
 
 
 # Examples
+## `feature` branches
 ```
 feature/add/share-button
 feature/update/share-button
@@ -33,6 +35,7 @@ feature/review/share-button
 feature/polish/share-button
 ```
 
+## `header` branches
 ```
 header/add/button
 header/update/button
@@ -42,6 +45,7 @@ header/polish/button
 footer/test/conditional-announcement-bar
 ```
 
+## `footer` branches
 ```
 footer/add/button
 footer/update/button
@@ -51,6 +55,17 @@ footer/polish/button
 footer/test/conditional-copyright-text
 ```
 
+## `page` branches
+```
+page/add/about-us
+page/update/about-us
+page/remove/about-us
+page/review/about-us
+page/polish/about-us
+page/test/about-us
+```
+
+## `global` branches
 ```
 global/add/shop-variables
 global/update/shop-variables
@@ -60,7 +75,9 @@ global/polish/shop-variables
 global/test/shop-variables
 ```
 
+## `hotfix` branches
 ```
 hotfix/remove/horizontal-scroll-responsive
+hotfix/update/script-active-navigation-item
 ```
 
